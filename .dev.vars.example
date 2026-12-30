@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local testing with `npm run preview`. Never commit .dev.vars.
+RESEND_API_KEY=
+LEAD_EMAIL_TO=
+LEAD_EMAIL_FROM=
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
