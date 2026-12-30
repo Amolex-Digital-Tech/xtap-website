@@ -8,7 +8,10 @@ export function XtapFooter() {
     <footer className="xt-foot">
       <div className="container xt-foot-grid">
         <div className="stack" style={{ gap: 12 }}>
-          <p><span className="xt-name" style={{ color: "#fff" }}>X TAP</span> <span className="xt-by" style={{ color: "#b9cbc1" }}>by Amolex</span></p>
+          <span className="xt-logo-tile">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logos/xtap-logo.svg" alt="X TAP by Amolex" width={1056} height={287} />
+          </span>
           <p style={{ color: "#b9cbc1", maxWidth: 320 }}>NFC business cards in Addis Ababa, made by <a href={site.companyUrl} style={{ color: "#fff" }}>{site.company}</a>.</p>
           <a href={site.whatsappOrder} target="_blank" rel="noopener noreferrer" className="nfc-wa"><Icon name="msg" size={20} /> WhatsApp us</a>
         </div>

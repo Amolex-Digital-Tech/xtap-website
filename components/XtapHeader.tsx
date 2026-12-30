@@ -6,7 +6,8 @@ export function XtapHeader() {
     <header className="xt-hdr">
       <div className="xt-bar">
         <Link href="/" className="xt-brand" aria-label="X TAP by Amolex, home">
-          <span className="xt-name">X TAP</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="xt-logo" src="/logos/xtap-logo.svg" alt="X TAP by Amolex" width={1056} height={287} />
           <span className="xt-by">by Amolex</span>
         </Link>
         <nav className="xt-nav" aria-label="Main">
